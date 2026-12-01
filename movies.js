@@ -1,9 +1,37 @@
 const MOVIES_DATA = {
   "upNext": {
-    "title": "Batman Begins (2005)",
-    "poster": "batman-begins.jpg"
+    "title": "A Beautiful Mind (2001)",
+    "poster": "a-beautiful-mind.jpg"
   },
   "movies": [
+      {
+      "title": "The Hunger Games: Sunrise on the Reaping (2026)",
+      "ratings": {
+        "abby": 4,
+        "elizabeth": 4,
+        "logan": 4
+      },
+      "dateWatched": "2026-11-29",
+      "poster": "sunrise-on-the-reaping.webp",
+      "genres": [
+        "action/adventure",
+        "scifi/fantasy"
+      ],
+    },
+      {
+      "title": "Batman Begins (2005)",
+      "ratings": {
+        "abby": 3.5,
+        "elizabeth": 3.5,
+        "logan": 4
+      },
+      "dateWatched": "2026-11-30",
+      "poster": "batman-begins.jpg",
+      "genres": [
+        "action/adventure",
+        "thriller"
+      ],
+    },
       {
       "title": "Strangers on a Train (1951)",
       "ratings": {
@@ -12,7 +40,7 @@ const MOVIES_DATA = {
         "logan": 4.5
       },
       "dateWatched": "2026-11-12",
-      "poster": "strangers on a train .webp",
+      "poster": "strangers-on-a-train.webp",
       "genres": [
         "drama",
         "thriller"
